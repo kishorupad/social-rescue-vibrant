@@ -12,7 +12,7 @@ const Footer: React.FC = () => {
           <div className="md:col-span-2">
             <div className="flex items-center space-x-2 mb-4">
               <LockKeyholeOpen className="h-6 w-6 text-blue-600" />
-              <span className="text-xl font-bold">SocialRescue</span>
+              <span className="text-xl font-bold">Kishor Upadhyaya</span>
             </div>
             <p className="text-gray-600 mb-4 max-w-md">
               Specialized IT services for recovering hacked social media accounts and resolving platform-specific issues with a high success rate.
@@ -80,7 +80,7 @@ const Footer: React.FC = () => {
         </div>
         
         <div className="pt-8 border-t border-gray-200 text-center text-gray-500 text-sm">
-          <p>&copy; {currentYear} SocialRescue. All rights reserved.</p>
+          <p>&copy; {currentYear} Kishor Upadhyaya. All rights reserved.</p>
         </div>
       </div>
     </footer>

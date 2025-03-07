@@ -7,7 +7,7 @@ const SocialProof: React.FC = () => {
   const stats = [
     { icon: <Users className="h-8 w-8 text-blue-600" />, count: "500+", label: "Accounts Recovered" },
     { icon: <ShieldCheck className="h-8 w-8 text-blue-600" />, count: "98%", label: "Success Rate" },
-    { icon: <Award className="h-8 w-8 text-blue-600" />, count: "5", label: "Years Experience" },
+    { icon: <Award className="h-8 w-8 text-blue-600" />, count: "7+", label: "Years Experience" },
     { icon: <ThumbsUp className="h-8 w-8 text-blue-600" />, count: "24h", label: "Avg. Response Time" }
   ];
 
@@ -53,7 +53,7 @@ const SocialProof: React.FC = () => {
             </div>
             <div>
               <h3 className="font-bold text-lg">Kishor Upadhyaya - IT Security Professional</h3>
-              <p className="text-gray-600">Helping users regain access to hacked social media accounts since 2019</p>
+              <p className="text-gray-600">Helping users regain access to hacked social media accounts since 2017</p>
             </div>
           </div>
         </div>

@@ -1,13 +1,13 @@
 
 import React from 'react';
-import { Shield, Award, CheckCircle } from 'lucide-react';
+import { Shield, Award, CheckCircle, GraduationCap, Globe } from 'lucide-react';
 import AnimatedText from './AnimatedText';
 
 const About: React.FC = () => {
   const stats = [
     { value: '98%', label: 'Success Rate' },
     { value: '500+', label: 'Accounts Recovered' },
-    { value: '24h', label: 'Average Response Time' },
+    { value: '7+', label: 'Years Experience' },
   ];
 
   return (
@@ -20,16 +20,29 @@ const About: React.FC = () => {
             </div>
             
             <AnimatedText 
-              text="IT Professional Specialized in Account Recovery" 
-              className="text-3xl md:text-4xl font-bold mb-6"
+              text="Kishor Upadhyaya" 
+              className="text-3xl md:text-4xl font-bold mb-3"
               animation="slide-in-left"
             />
             
             <AnimatedText 
-              text="With years of experience in IT security and social media platforms, I help people regain access to their hacked accounts and provide expert guidance on securing their online presence."
-              className="text-lg text-gray-600 mb-6"
+              text="IT Professional Specialized in Account Recovery" 
+              className="text-2xl md:text-3xl font-bold mb-6"
+              animation="slide-in-left"
+            />
+            
+            <AnimatedText 
+              text="I am a seasoned IT professional with over 7 years of experience. My curiosity and dedication to technology began at an early age and have grown into a passionate career."
+              className="text-lg text-gray-600 mb-4"
               animation="slide-in-left"
               delay={100}
+            />
+            
+            <AnimatedText 
+              text="Currently pursuing a Bachelor's degree in Computer Engineering from Nepal Engineering College (NEC), I specialize in helping individuals recover hacked social media accounts and resolving various platform issues."
+              className="text-lg text-gray-600 mb-6"
+              animation="slide-in-left"
+              delay={200}
             />
             
             <div className="space-y-4 mb-8">
@@ -85,10 +98,10 @@ const About: React.FC = () => {
                     animationDelay: '600ms' 
                   }}
                 >
-                  <Shield className="h-12 w-12 text-blue-600 mr-4 flex-shrink-0" />
+                  <GraduationCap className="h-12 w-12 text-blue-600 mr-4 flex-shrink-0" />
                   <div>
-                    <h3 className="font-bold text-lg mb-1">Security Focused</h3>
-                    <p className="text-gray-700">Not just recovery, but ensuring your accounts stay protected in the future.</p>
+                    <h3 className="font-bold text-lg mb-1">Education</h3>
+                    <p className="text-gray-700">Bachelor's in Computer Engineering, Nepal Engineering College (NEC), Changunarayan, Bhaktapur, Nepal</p>
                   </div>
                 </div>
                 
@@ -100,10 +113,10 @@ const About: React.FC = () => {
                     animationDelay: '750ms' 
                   }}
                 >
-                  <Award className="h-12 w-12 text-blue-600 mr-4 flex-shrink-0" />
+                  <Globe className="h-12 w-12 text-blue-600 mr-4 flex-shrink-0" />
                   <div>
-                    <h3 className="font-bold text-lg mb-1">Proven Experience</h3>
-                    <p className="text-gray-700">Years of successful account recovery across all major social platforms.</p>
+                    <h3 className="font-bold text-lg mb-1">Approach</h3>
+                    <p className="text-gray-700">My work is driven by extensive research, keeping up-to-date with cybersecurity and social media policies. Effective communication and cooperation are my primary attributes.</p>
                   </div>
                 </div>
               </div>

@@ -23,7 +23,7 @@ const Hero: React.FC = () => {
           />
           
           <AnimatedText 
-            text="Expert assistance recovering hacked Facebook, Instagram, YouTube accounts and other social media platforms with a proven track record of success."
+            text="IT professional with over 7 years of experience helping clients recover hacked Facebook, Instagram, YouTube accounts and other social media platforms with a proven track record of success."
             className="text-xl text-gray-600 max-w-2xl mx-auto mb-8"
             delay={200}
           />

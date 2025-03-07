@@ -45,7 +45,7 @@ const Header: React.FC = () => {
       <div className="container mx-auto flex items-center justify-between">
         <a href="#home" className="flex items-center space-x-2">
           <LockKeyholeOpen className="h-7 w-7 text-blue-600" />
-          <span className="text-xl font-bold">SocialRescue</span>
+          <span className="text-xl font-bold">Kishor Upadhyaya</span>
         </a>
 
         {/* Desktop Navigation */}
