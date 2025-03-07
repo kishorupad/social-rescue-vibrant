@@ -1,0 +1,58 @@
+
+import React from 'react';
+import { Button } from "@/components/ui/button";
+import { ArrowRight, ShieldCheck } from 'lucide-react';
+import AnimatedText from './AnimatedText';
+
+const Hero: React.FC = () => {
+  return (
+    <section 
+      id="home"
+      className="relative pt-32 pb-20 md:pt-40 md:pb-32 overflow-hidden"
+    >
+      <div className="container mx-auto">
+        <div className="max-w-4xl mx-auto text-center">
+          <div className="inline-flex items-center justify-center px-4 py-2 mb-6 rounded-full bg-blue-50 border border-blue-100">
+            <ShieldCheck className="h-4 w-4 text-blue-600 mr-2" />
+            <span className="text-sm font-medium text-blue-700">Professional Account Recovery</span>
+          </div>
+          
+          <AnimatedText 
+            text="Recover Your Hacked Social Media Accounts" 
+            className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-6"
+          />
+          
+          <AnimatedText 
+            text="Expert assistance recovering hacked Facebook, Instagram, YouTube accounts and other social media platforms with a proven track record of success."
+            className="text-xl text-gray-600 max-w-2xl mx-auto mb-8"
+            delay={200}
+          />
+          
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mt-8">
+            <Button 
+              className="bg-blue-600 hover:bg-blue-700 transition-all px-6 py-6 text-lg"
+              size="lg"
+            >
+              Get Help Now
+              <ArrowRight className="ml-2 h-5 w-5" />
+            </Button>
+            
+            <Button 
+              variant="outline" 
+              className="border-blue-200 hover:bg-blue-50 text-blue-700 hover:text-blue-800 px-6 py-6 text-lg"
+              size="lg"
+            >
+              View Success Stories
+            </Button>
+          </div>
+        </div>
+      </div>
+      
+      {/* Background decoration */}
+      <div className="absolute -top-10 right-0 w-72 h-72 bg-blue-50 rounded-full blur-3xl opacity-60 -z-10"></div>
+      <div className="absolute bottom-0 left-0 w-96 h-96 bg-blue-50 rounded-full blur-3xl opacity-60 -z-10"></div>
+    </section>
+  );
+};
+
+export default Hero;
