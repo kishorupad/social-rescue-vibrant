@@ -8,7 +8,7 @@ const Hero: React.FC = () => {
   return (
     <section 
       id="home"
-      className="relative pt-32 pb-20 md:pt-40 md:pb-32 overflow-hidden"
+      className="relative pt-32 pb-20 md:pt-40 md:pb-32 overflow-hidden border-blue-600 border-t-8"
     >
       <div className="container mx-auto">
         <div className="max-w-4xl mx-auto text-center">
