@@ -19,18 +19,18 @@ const Hero: React.FC = () => {
           
           <AnimatedText 
             text="Recover Your Hacked Social Media Accounts" 
-            className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-6"
+            className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-6 font-montserrat"
           />
           
           <AnimatedText 
             text="IT professional with over 7 years of experience helping clients recover hacked Facebook, Instagram, YouTube accounts and other social media platforms with a proven track record of success."
-            className="text-xl text-gray-600 max-w-2xl mx-auto mb-8"
+            className="text-xl text-gray-600 max-w-2xl mx-auto mb-8 font-roboto"
             delay={200}
           />
           
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mt-8">
             <Button 
-              className="bg-blue-600 hover:bg-blue-700 transition-all px-6 py-6 text-lg"
+              className="bg-blue-600 hover:bg-blue-700 hover:scale-105 transition-all px-6 py-6 text-lg"
               size="lg"
             >
               Get Help Now
@@ -39,7 +39,7 @@ const Hero: React.FC = () => {
             
             <Button 
               variant="outline" 
-              className="border-blue-200 hover:bg-blue-50 text-blue-700 hover:text-blue-800 px-6 py-6 text-lg"
+              className="border-blue-200 hover:bg-blue-50 text-blue-700 hover:text-blue-800 hover:scale-105 transition-all px-6 py-6 text-lg"
               size="lg"
             >
               View Success Stories

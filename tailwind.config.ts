@@ -19,6 +19,10 @@ export default {
 			}
 		},
 		extend: {
+			fontFamily: {
+				'roboto': ['Roboto', 'sans-serif'],
+				'montserrat': ['Montserrat', 'sans-serif'],
+			},
 			colors: {
 				border: 'hsl(var(--border))',
 				input: 'hsl(var(--input))',
@@ -74,6 +78,18 @@ export default {
 					700: '#0369a1',
 					800: '#075985',
 					900: '#0c4a6e',
+				},
+				navy: {
+					50: '#f5f7fa',
+					100: '#e4e9f2',
+					200: '#cbd4e6',
+					300: '#a6b6d3',
+					400: '#7a91bc',
+					500: '#5d73a6',
+					600: '#485c8a',
+					700: '#3b4a71',
+					800: '#34405f',
+					900: '#2f3851',
 				},
 			},
 			borderRadius: {
