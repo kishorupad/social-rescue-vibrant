@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { Users, ShieldCheck, Award, ThumbsUp } from 'lucide-react';
 import AnimatedText from './AnimatedText';
@@ -32,12 +31,7 @@ const SocialProof: React.FC = () => {
           {stats.map((stat, index) => (
             <div 
               key={index}
-              className="flex flex-col items-center text-center transform transition-all duration-300 hover:scale-105"
-              style={{ 
-                opacity: 0, 
-                animation: 'fade-in 0.5s ease-out forwards', 
-                animationDelay: `${200 + (index * 100)}ms` 
-              }}
+              className="flex flex-col items-center text-center"
             >
               <div className="bg-white p-4 rounded-full shadow-sm mb-4">
                 {stat.icon}
@@ -48,14 +42,7 @@ const SocialProof: React.FC = () => {
           ))}
         </div>
         
-        <div 
-          className="bg-white shadow-md rounded-xl p-6 mt-16 max-w-3xl mx-auto border border-blue-100 transition-all duration-300 hover:shadow-lg"
-          style={{ 
-            opacity: 0, 
-            animation: 'fade-in 0.5s ease-out forwards', 
-            animationDelay: '600ms' 
-          }}
-        >
+        <div className="bg-white shadow-md rounded-xl p-6 mt-16 max-w-3xl mx-auto border border-blue-100">
           <div className="flex items-center">
             <div className="p-3 rounded-full bg-blue-50 mr-4">
               <ShieldCheck className="h-6 w-6 text-blue-600" />
@@ -67,7 +54,6 @@ const SocialProof: React.FC = () => {
           </div>
         </div>
         
-        {/* Client Logos Section */}
         <div className="mt-24 max-w-5xl mx-auto">
           <AnimatedText 
             text="Our Customers" 
@@ -76,24 +62,15 @@ const SocialProof: React.FC = () => {
           <AnimatedText 
             text="As a user, it is important to have a positive experience when using a website or app." 
             className="text-center text-gray-600 mb-16 max-w-3xl mx-auto"
-            delay={200}
           />
           
           <div className="flex flex-wrap justify-center items-center gap-8 md:gap-12">
             {clientLogos.map((client, index) => (
-              <div 
-                key={index} 
-                className="transform transition-all duration-300 hover:scale-110 opacity-70 hover:opacity-100"
-                style={{ 
-                  opacity: 0, 
-                  animation: 'fade-in 0.5s ease-out forwards', 
-                  animationDelay: `${400 + (index * 100)}ms` 
-                }}
-              >
+              <div key={index} className="opacity-70 hover:opacity-100">
                 <img 
                   src={client.imgPath} 
                   alt={`${client.name} logo`} 
-                  className="h-8 md:h-10 object-contain grayscale hover:grayscale-0 transition-all duration-300" 
+                  className="h-8 md:h-10 object-contain grayscale hover:grayscale-0" 
                 />
               </div>
             ))}
