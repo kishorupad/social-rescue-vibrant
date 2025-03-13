@@ -39,7 +39,7 @@ const services = [
 
 const Services: React.FC = () => {
   return (
-    <section id="services" className="section-padding bg-gray-50">
+    <section id="services" className="section-padding bg-gradient-to-b from-gray-50 to-white py-24">
       <div className="container mx-auto">
         <AnimatedText 
           text="My Services" 
@@ -51,17 +51,17 @@ const Services: React.FC = () => {
           delay={100}
         />
         
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
           {services.map((service, index) => (
             <Card 
               key={index} 
-              className="glass-card border-0 overflow-hidden transition-all hover:shadow-md hover:translate-y-[-5px]"
+              className="glass-card border-0 overflow-hidden transition-all duration-300 hover:shadow-xl hover:translate-y-[-8px] rounded-xl"
             >
-              <CardHeader>
-                <div className="mb-4">
+              <CardHeader className="pb-2">
+                <div className="w-16 h-16 rounded-full bg-blue-50 flex items-center justify-center mb-4">
                   {service.icon}
                 </div>
-                <CardTitle className="text-xl font-bold">{service.title}</CardTitle>
+                <CardTitle className="text-xl font-bold text-gray-900">{service.title}</CardTitle>
               </CardHeader>
               <CardContent>
                 <CardDescription className="text-base text-gray-600">

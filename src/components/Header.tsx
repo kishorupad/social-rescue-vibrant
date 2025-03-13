@@ -43,14 +43,14 @@ const Header: React.FC = () => {
       className={cn(
         "fixed top-0 left-0 right-0 z-50 py-4 transition-all duration-300",
         isScrolled 
-          ? "bg-white/80 backdrop-blur-md shadow-sm" 
+          ? "bg-white/90 backdrop-blur-md shadow-sm" 
           : "bg-transparent"
       )}
     >
       <div className="container mx-auto flex items-center justify-between">
         <a href="#home" className="flex items-center space-x-2">
           <LockKeyholeOpen className="h-7 w-7 text-blue-600" />
-          <span className="text-xl font-bold">Kishor Upadhyaya</span>
+          <span className="text-xl font-bold font-montserrat">Kishor Upadhyaya</span>
         </a>
 
         {/* Desktop Navigation */}
@@ -59,13 +59,14 @@ const Header: React.FC = () => {
             <a
               key={item.label}
               href={item.href}
-              className="text-sm font-medium text-gray-700 hover:text-blue-600 transition-colors"
+              className="text-sm font-medium text-gray-700 hover:text-blue-600 transition-colors relative group"
             >
               {item.label}
+              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-blue-600 transition-all group-hover:w-full"></span>
             </a>
           ))}
           <Button 
-            className="bg-blue-600 hover:bg-blue-700 transition-colors"
+            className="bg-blue-600 hover:bg-blue-700 transition-colors shadow-md"
             onClick={scrollToContact}
           >
             Get Help Now
@@ -109,7 +110,7 @@ const Header: React.FC = () => {
               </a>
             ))}
             <Button 
-              className="bg-blue-600 hover:bg-blue-700 transition-colors w-full mt-4"
+              className="bg-blue-600 hover:bg-blue-700 transition-colors w-full mt-4 shadow-md"
               onClick={scrollToContact}
             >
               Get Help Now
