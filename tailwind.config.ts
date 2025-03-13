@@ -91,6 +91,24 @@ export default {
 					800: '#34405f',
 					900: '#2f3851',
 				},
+				// New professional dark theme colors
+				dark: {
+					primary: '#1F1F1F',    // Dark Gray (primary)
+					secondary: '#2C2C2C',  // Charcoal (secondary)
+					accent: '#39FF14',     // Neon Green (accent)
+					highlight: '#00FFFF',  // Electric Blue (highlight)
+					text: '#E0E0E0',       // Light Gray (text)
+					50: '#2F2F2F',
+					100: '#3F3F3F',
+					200: '#4F4F4F',
+					300: '#5F5F5F',
+					400: '#6F6F6F',
+					500: '#7F7F7F',
+					600: '#8F8F8F',
+					700: '#9F9F9F',
+					800: '#AFAFAF',
+					900: '#BFBFBF',
+				}
 			},
 			borderRadius: {
 				lg: 'var(--radius)',
@@ -152,6 +170,22 @@ export default {
 						transform: 'translateY(-5px)'
 					},
 				},
+				'glow': {
+					'0%, 100%': {
+						boxShadow: '0 0 5px #39FF14, 0 0 10px #39FF14',
+					},
+					'50%': {
+						boxShadow: '0 0 20px #39FF14, 0 0 25px #39FF14',
+					},
+				},
+				'pulse': {
+					'0%, 100%': {
+						opacity: '1',
+					},
+					'50%': {
+						opacity: '0.7',
+					},
+				},
 			},
 			animation: {
 				'accordion-down': 'accordion-down 0.2s ease-out',
@@ -160,6 +194,8 @@ export default {
 				'slide-in-right': 'slide-in-right 0.5s ease-out',
 				'slide-in-left': 'slide-in-left 0.5s ease-out',
 				'float': 'float 4s ease-in-out infinite',
+				'glow': 'glow 2s ease-in-out infinite',
+				'pulse': 'pulse 2s ease-in-out infinite',
 			}
 		}
 	},
