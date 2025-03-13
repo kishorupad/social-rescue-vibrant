@@ -33,24 +33,19 @@ const Header: React.FC = () => {
     setMobileMenuOpen(false);
   };
 
-  const scrollToContact = () => {
-    document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
-    closeMobileMenu();
-  };
-
   return (
     <header 
       className={cn(
         "fixed top-0 left-0 right-0 z-50 py-4 transition-all duration-300",
         isScrolled 
-          ? "bg-dark-primary/90 backdrop-blur-md border-b border-dark-highlight/10" 
+          ? "bg-white/80 backdrop-blur-md shadow-sm" 
           : "bg-transparent"
       )}
     >
       <div className="container mx-auto flex items-center justify-between">
         <a href="#home" className="flex items-center space-x-2">
-          <LockKeyholeOpen className="h-7 w-7 text-dark-accent tech-glow" />
-          <span className="text-xl font-bold font-montserrat text-dark-text">Kishor Upadhyaya</span>
+          <LockKeyholeOpen className="h-7 w-7 text-blue-600" />
+          <span className="text-xl font-bold">Kishor Upadhyaya</span>
         </a>
 
         {/* Desktop Navigation */}
@@ -59,23 +54,19 @@ const Header: React.FC = () => {
             <a
               key={item.label}
               href={item.href}
-              className="text-sm font-medium text-dark-text hover:text-dark-accent transition-colors relative group"
+              className="text-sm font-medium text-gray-700 hover:text-blue-600 transition-colors"
             >
               {item.label}
-              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-dark-accent transition-all group-hover:w-full"></span>
             </a>
           ))}
-          <Button 
-            className="bg-dark-accent hover:bg-dark-accent/90 transition-colors shadow-md text-dark-primary"
-            onClick={scrollToContact}
-          >
+          <Button className="bg-blue-600 hover:bg-blue-700 transition-colors">
             Get Help Now
           </Button>
         </nav>
 
         {/* Mobile Menu Button */}
         <button 
-          className="md:hidden text-dark-text" 
+          className="md:hidden text-gray-700" 
           onClick={toggleMobileMenu}
           aria-label="Toggle menu"
         >
@@ -90,7 +81,7 @@ const Header: React.FC = () => {
       {/* Mobile Navigation */}
       <div
         className={cn(
-          "fixed inset-0 z-40 bg-dark-primary/95 backdrop-blur-md transition-all duration-300 transform",
+          "fixed inset-0 z-40 bg-white/95 backdrop-blur-md transition-all duration-300 transform",
           mobileMenuOpen 
             ? "translate-x-0 opacity-100" 
             : "translate-x-full opacity-0",
@@ -103,15 +94,15 @@ const Header: React.FC = () => {
               <a
                 key={item.label}
                 href={item.href}
-                className="text-xl font-medium text-dark-text hover:text-dark-accent transition-colors"
+                className="text-xl font-medium text-gray-800 hover:text-blue-600 transition-colors"
                 onClick={closeMobileMenu}
               >
                 {item.label}
               </a>
             ))}
             <Button 
-              className="bg-dark-accent hover:bg-dark-accent/90 transition-colors w-full mt-4 shadow-md text-dark-primary"
-              onClick={scrollToContact}
+              className="bg-blue-600 hover:bg-blue-700 transition-colors w-full mt-4"
+              onClick={closeMobileMenu}
             >
               Get Help Now
             </Button>
