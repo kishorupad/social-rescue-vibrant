@@ -49,7 +49,7 @@ const Header: React.FC = () => {
     >
       <div className="container mx-auto flex items-center justify-between">
         <a href="#home" className="flex items-center space-x-2">
-          <LockKeyholeOpen className="h-7 w-7 text-blue-600" />
+          <LockKeyholeOpen className="h-7 w-7 text-navy-600" />
           <span className="text-xl font-bold font-montserrat">Kishor Upadhyaya</span>
         </a>
 
@@ -59,14 +59,14 @@ const Header: React.FC = () => {
             <a
               key={item.label}
               href={item.href}
-              className="text-sm font-medium text-gray-700 hover:text-blue-600 transition-colors relative group"
+              className="text-sm font-medium text-gray-700 hover:text-navy-600 transition-colors relative group"
             >
               {item.label}
-              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-blue-600 transition-all group-hover:w-full"></span>
+              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-navy-600 transition-all group-hover:w-full"></span>
             </a>
           ))}
           <Button 
-            className="bg-blue-600 hover:bg-blue-700 transition-colors shadow-md"
+            className="bg-navy-600 hover:bg-navy-700 transition-colors shadow-md"
             onClick={scrollToContact}
           >
             Get Help Now
@@ -103,14 +103,14 @@ const Header: React.FC = () => {
               <a
                 key={item.label}
                 href={item.href}
-                className="text-xl font-medium text-gray-800 hover:text-blue-600 transition-colors"
+                className="text-xl font-medium text-gray-800 hover:text-navy-600 transition-colors"
                 onClick={closeMobileMenu}
               >
                 {item.label}
               </a>
             ))}
             <Button 
-              className="bg-blue-600 hover:bg-blue-700 transition-colors w-full mt-4 shadow-md"
+              className="bg-navy-600 hover:bg-navy-700 transition-colors w-full mt-4 shadow-md"
               onClick={scrollToContact}
             >
               Get Help Now
