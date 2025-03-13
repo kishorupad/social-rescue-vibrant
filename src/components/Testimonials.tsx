@@ -8,22 +8,22 @@ import { Star, MessageCircle, ThumbsUp } from 'lucide-react';
 const testimonials = {
   facebook: [
     {
-      name: "Sarah Johnson",
+      name: "Prabesh",
       platform: "Facebook",
       testimonial: "I had lost access to my Facebook business page and was desperate. Within 48 hours, my account was recovered! Extremely professional service.",
-      image: "/placeholder.svg"
+      image: "/src/kkk.jpg"
     },
     {
       name: "Michael Thomas",
       platform: "Facebook",
       testimonial: "After trying for weeks to recover my hacked Facebook account, I found this service. The problem was resolved in just a few days. Highly recommended!",
-      image: "/placeholder.svg"
+      image: "/src/kkk.jpg"
     },
     {
       name: "Emma Wilson",
       platform: "Facebook",
       testimonial: "Someone hacked my Facebook and was messaging my friends. The recovery process was smooth and the additional security advice was invaluable.",
-      image: "/placeholder.svg"
+      image: "/src/kkk.jpg"
     },
   ],
   instagram: [
@@ -31,19 +31,19 @@ const testimonials = {
       name: "James Rodriguez",
       platform: "Instagram",
       testimonial: "My Instagram business account with over 50K followers was hacked. This service helped me recover it quickly and secure it properly.",
-      image: "/placeholder.svg"
+      image: "/src/kkk.jpg"
     },
     {
       name: "Olivia Martinez",
       platform: "Instagram",
       testimonial: "I thought my Instagram account was gone forever after being hacked. The recovery process was professional and effective. Thank you!",
-      image: "/placeholder.svg"
+      image: "/src/kkk.jpg"
     },
     {
       name: "Daniel Lee",
       platform: "Instagram",
       testimonial: "After contacting Instagram support with no success, I turned to this service. My account was recovered within days. Excellent service!",
-      image: "/placeholder.svg"
+      image: "/src/kkk.jpg"
     },
   ],
   youtube: [
@@ -51,19 +51,19 @@ const testimonials = {
       name: "Lisa Wang",
       platform: "YouTube",
       testimonial: "My YouTube channel was compromised and I was locked out. This service not only recovered my account but helped secure it better than before.",
-      image: "/placeholder.svg"
+      image: "/src/kkk.jpg"
     },
     {
       name: "Robert Johnson",
       platform: "YouTube",
       testimonial: "As a content creator, losing my YouTube channel was devastating. Thanks to this professional service, I got it back within a week!",
-      image: "/placeholder.svg"
+      image: "/src/kkk.jpg"
     },
     {
       name: "Jennifer Smith",
       platform: "YouTube",
       testimonial: "The assistance I received was outstanding. My YouTube channel is now restored and the security measures implemented give me peace of mind.",
-      image: "/placeholder.svg"
+      image: "/src/kkk.jpg"
     },
   ],
 };

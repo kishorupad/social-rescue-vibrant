@@ -13,20 +13,20 @@ const Contact: React.FC = () => {
       icon: <Phone className="h-10 w-10 text-blue-600" />,
       title: 'Call Me',
       description: 'Speak directly about your issue',
-      value: '+1 (555) 123-4567',
+      value: '+977 9843818304',
     },
     {
       icon: <Mail className="h-10 w-10 text-blue-600" />,
       title: 'Email Me',
       description: 'Send details about your problem',
-      value: 'help@socialrescue.com',
+      value: 'kishorupadhyaya222@gmail.com',
     },
-    {
-      icon: <MessageSquare className="h-10 w-10 text-blue-600" />,
-      title: 'Live Chat',
-      description: 'Chat with me directly',
-      value: 'Available 9am-6pm EST',
-    },
+    // {
+    //   icon: <MessageSquare className="h-10 w-10 text-blue-600" />,
+    //   title: 'Live Chat',
+    //   description: 'Chat with me directly',
+    //   value: 'Available 9am-6pm EST',
+    // },
   ];
 
   return (
@@ -54,7 +54,7 @@ const Contact: React.FC = () => {
                       </label>
                       <Input 
                         id="name" 
-                        placeholder="John Doe" 
+                        placeholder="your name" 
                         className="border-gray-200 focus:border-blue-500"
                       />
                     </div>
@@ -65,7 +65,7 @@ const Contact: React.FC = () => {
                       <Input 
                         id="email" 
                         type="email" 
-                        placeholder="john@example.com" 
+                        placeholder="your emmail" 
                         className="border-gray-200 focus:border-blue-500"
                       />
                     </div>
