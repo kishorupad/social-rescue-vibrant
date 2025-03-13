@@ -39,7 +39,7 @@ const services = [
 
 const Services: React.FC = () => {
   return (
-    <section id="services" className="section-padding bg-gradient-to-b from-gray-50 to-white py-24">
+    <section id="services" className="section-padding bg-gradient-to-b from-navy-50 to-white py-24">
       <div className="container mx-auto">
         <AnimatedText 
           text="My Services" 
