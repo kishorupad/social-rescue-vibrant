@@ -33,6 +33,11 @@ const Header: React.FC = () => {
     setMobileMenuOpen(false);
   };
 
+  const scrollToContact = () => {
+    document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
+    closeMobileMenu();
+  };
+
   return (
     <header 
       className={cn(
@@ -59,7 +64,10 @@ const Header: React.FC = () => {
               {item.label}
             </a>
           ))}
-          <Button className="bg-blue-600 hover:bg-blue-700 transition-colors">
+          <Button 
+            className="bg-blue-600 hover:bg-blue-700 transition-colors"
+            onClick={scrollToContact}
+          >
             Get Help Now
           </Button>
         </nav>
@@ -102,7 +110,7 @@ const Header: React.FC = () => {
             ))}
             <Button 
               className="bg-blue-600 hover:bg-blue-700 transition-colors w-full mt-4"
-              onClick={closeMobileMenu}
+              onClick={scrollToContact}
             >
               Get Help Now
             </Button>

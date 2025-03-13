@@ -32,6 +32,9 @@ const Hero: React.FC = () => {
             <Button 
               className="bg-blue-600 hover:bg-blue-700 hover:scale-105 transition-all px-6 py-6 text-lg"
               size="lg"
+              onClick={() => {
+                document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
+              }}
             >
               Get Help Now
               <ArrowRight className="ml-2 h-5 w-5" />
@@ -41,6 +44,9 @@ const Hero: React.FC = () => {
               variant="outline" 
               className="border-blue-200 hover:bg-blue-50 text-blue-700 hover:text-blue-800 hover:scale-105 transition-all px-6 py-6 text-lg"
               size="lg"
+              onClick={() => {
+                document.getElementById('testimonials')?.scrollIntoView({ behavior: 'smooth' });
+              }}
             >
               View Success Stories
             </Button>
