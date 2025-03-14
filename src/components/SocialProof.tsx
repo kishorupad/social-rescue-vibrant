@@ -1,13 +1,14 @@
+
 import React from 'react';
 import { Users, ShieldCheck, Award, ThumbsUp } from 'lucide-react';
 import AnimatedText from './AnimatedText';
 
 const SocialProof: React.FC = () => {
   const stats = [
-    { icon: <Users className="h-8 w-8 text-blue-600" />, count: "500+", label: "Accounts Recovered" },
-    { icon: <ShieldCheck className="h-8 w-8 text-blue-600" />, count: "98%", label: "Success Rate" },
-    { icon: <Award className="h-8 w-8 text-blue-600" />, count: "7+", label: "Years Experience" },
-    { icon: <ThumbsUp className="h-8 w-8 text-blue-600" />, count: "24h", label: "Avg. Response Time" }
+    { icon: <Users className="h-8 w-8 text-custom-teal" />, count: "500+", label: "Accounts Recovered" },
+    { icon: <ShieldCheck className="h-8 w-8 text-custom-teal" />, count: "98%", label: "Success Rate" },
+    { icon: <Award className="h-8 w-8 text-custom-teal" />, count: "7+", label: "Years Experience" },
+    { icon: <ThumbsUp className="h-8 w-8 text-custom-teal" />, count: "24h", label: "Avg. Response Time" }
   ];
   
   const clientLogos = [
@@ -20,7 +21,7 @@ const SocialProof: React.FC = () => {
   ];
 
   return (
-    <section id="trust" className="py-16 bg-gradient-to-b from-white to-blue-50">
+    <section id="trust" className="py-16 bg-gradient-to-b from-white to-custom-lightblue/30">
       <div className="container mx-auto">
         <AnimatedText 
           text="Trusted by Hundreds of Users" 
@@ -36,16 +37,16 @@ const SocialProof: React.FC = () => {
               <div className="bg-white p-4 rounded-full shadow-sm mb-4">
                 {stat.icon}
               </div>
-              <h3 className="text-3xl font-bold text-gray-900 mb-2 font-montserrat">{stat.count}</h3>
+              <h3 className="text-3xl font-bold text-custom-teal mb-2 font-montserrat">{stat.count}</h3>
               <p className="text-gray-600 font-roboto">{stat.label}</p>
             </div>
           ))}
         </div>
         
-        <div className="bg-white shadow-md rounded-xl p-6 mt-16 max-w-3xl mx-auto border border-blue-100">
+        <div className="bg-white shadow-md rounded-xl p-6 mt-16 max-w-3xl mx-auto border border-custom-lightblue">
           <div className="flex items-center">
-            <div className="p-3 rounded-full bg-blue-50 mr-4">
-              <ShieldCheck className="h-6 w-6 text-blue-600" />
+            <div className="p-3 rounded-full bg-custom-lightblue/30 mr-4">
+              <ShieldCheck className="h-6 w-6 text-custom-teal" />
             </div>
             <div>
               <h3 className="font-bold text-lg font-montserrat">Kishor Upadhyaya - IT Security Professional</h3>
