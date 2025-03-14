@@ -6,32 +6,32 @@ import AnimatedText from './AnimatedText';
 
 const services = [
   {
-    icon: <Facebook className="h-10 w-10 text-blue-600" />,
+    icon: <Facebook className="h-10 w-10 text-custom-teal" />,
     title: 'Facebook Recovery',
     description: 'Get back access to your hacked or locked Facebook account with expert assistance.',
   },
   {
-    icon: <Instagram className="h-10 w-10 text-blue-600" />,
+    icon: <Instagram className="h-10 w-10 text-custom-teal" />,
     title: 'Instagram Recovery',
     description: 'Recover your Instagram account from hackers and regain control of your profile.',
   },
   {
-    icon: <Youtube className="h-10 w-10 text-blue-600" />,
+    icon: <Youtube className="h-10 w-10 text-custom-teal" />,
     title: 'YouTube Recovery',
     description: 'Restore access to your YouTube channel and protect your content and subscribers.',
   },
   {
-    icon: <MessageSquare className="h-10 w-10 text-blue-600" />,
+    icon: <MessageSquare className="h-10 w-10 text-custom-teal" />,
     title: 'Social Media Support',
     description: 'Get assistance with various social media issues and platform-specific problems.',
   },
   {
-    icon: <Lock className="h-10 w-10 text-blue-600" />,
+    icon: <Lock className="h-10 w-10 text-custom-teal" />,
     title: 'Security Consultation',
     description: 'Learn how to secure your accounts and prevent future unauthorized access.',
   },
   {
-    icon: <Search className="h-10 w-10 text-blue-600" />,
+    icon: <Search className="h-10 w-10 text-custom-teal" />,
     title: 'Account Investigation',
     description: 'Professional investigation to determine how your account was compromised.',
   },
@@ -39,7 +39,7 @@ const services = [
 
 const Services: React.FC = () => {
   return (
-    <section id="services" className="section-padding bg-gray-50">
+    <section id="services" className="section-padding bg-custom-lightgray">
       <div className="container mx-auto">
         <AnimatedText 
           text="My Services" 
@@ -61,7 +61,7 @@ const Services: React.FC = () => {
                 <div className="mb-4">
                   {service.icon}
                 </div>
-                <CardTitle className="text-xl font-bold">{service.title}</CardTitle>
+                <CardTitle className="text-xl font-bold text-custom-teal">{service.title}</CardTitle>
               </CardHeader>
               <CardContent>
                 <CardDescription className="text-base text-gray-600">
