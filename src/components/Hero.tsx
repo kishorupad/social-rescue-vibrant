@@ -54,7 +54,10 @@ const Hero: React.FC = () => {
           </div>
 
           <div className="mx-auto lg:mx-0 max-w-md relative">
+            {/* Background decorative element for the image */}
             <div className="absolute inset-0 bg-custom-teal/30 rounded-2xl transform rotate-3 scale-105 -z-10"></div>
+            
+            {/* Featured photo with styled container */}
             <div className="rounded-2xl overflow-hidden border-4 border-custom-teal shadow-2xl transform hover:scale-105 transition-all duration-300 relative">
               <AspectRatio ratio={3/4}>
                 <img 
@@ -63,11 +66,17 @@ const Hero: React.FC = () => {
                   className="w-full h-full object-cover" 
                 />
               </AspectRatio>
+              
+              {/* Caption overlay */}
               <div className="absolute bottom-0 left-0 right-0 bg-custom-teal/70 text-white p-4 backdrop-blur-sm">
                 <h3 className="text-xl font-bold">Kishor Upadhyaya</h3>
                 <p className="text-sm">IT Professional & Account Recovery Expert</p>
               </div>
             </div>
+            
+            {/* Decorative elements */}
+            <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-custom-green/20 rounded-full -z-10"></div>
+            <div className="absolute -top-4 -left-4 w-16 h-16 bg-custom-teal/20 rounded-full -z-10"></div>
           </div>
         </div>
       </div>
