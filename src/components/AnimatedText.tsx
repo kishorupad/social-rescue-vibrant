@@ -11,10 +11,15 @@ interface AnimatedTextProps {
 
 const AnimatedText: React.FC<AnimatedTextProps> = ({
   text,
-  className
+  className,
+  delay = 0,
+  animation = 'animate-fade-in'
 }) => {
   return (
-    <div className={cn(className)}>
+    <div 
+      className={cn(className, animation)} 
+      style={{ animationDelay: `${delay}ms`, animationFillMode: 'forwards' }}
+    >
       {text}
     </div>
   );

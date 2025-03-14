@@ -14,14 +14,18 @@ const Hero: React.FC = () => {
       <div className="container mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div className="max-w-2xl mx-auto lg:mx-0 text-center lg:text-left">
-            <div className="inline-flex items-center justify-center px-4 py-2 mb-6 rounded-full bg-custom-lightblue/30 border border-custom-lightblue">
+            <div className="inline-flex items-center justify-center px-4 py-2 mb-6 rounded-full bg-custom-lightblue/30 border border-custom-teal">
               <ShieldCheck className="h-4 w-4 text-custom-teal mr-2" />
               <span className="text-sm font-medium text-custom-teal">Professional Account Recovery</span>
             </div>
             
+            <h1 className="text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight mb-3 font-montserrat text-custom-teal animate-fade-in">
+              Kishor Upadhyaya
+            </h1>
+            
             <AnimatedText 
-              text="Recover Your Hacked Social Media Accounts" 
-              className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-6 font-montserrat text-custom-teal"
+              text="Social Media Account Recovery Expert" 
+              className="text-2xl md:text-3xl font-bold mb-6 text-custom-green"
             />
             
             <AnimatedText 
@@ -32,7 +36,7 @@ const Hero: React.FC = () => {
             
             <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mt-8">
               <Button 
-                className="bg-custom-teal hover:bg-custom-teal/90 hover:scale-105 transition-all px-6 py-6 text-lg"
+                className="bg-custom-teal hover:bg-custom-teal/90 hover:scale-105 transition-all px-6 py-6 text-lg w-full sm:w-auto"
                 size="lg"
               >
                 Get Help Now
@@ -41,7 +45,7 @@ const Hero: React.FC = () => {
               
               <Button 
                 variant="outline" 
-                className="border-custom-lightblue hover:bg-custom-lightblue/20 text-custom-teal hover:text-custom-teal/90 hover:scale-105 transition-all px-6 py-6 text-lg"
+                className="border-custom-teal hover:bg-custom-teal/20 text-custom-teal hover:text-custom-teal/90 hover:scale-105 transition-all px-6 py-6 text-lg w-full sm:w-auto"
                 size="lg"
               >
                 View Success Stories
@@ -49,8 +53,9 @@ const Hero: React.FC = () => {
             </div>
           </div>
 
-          <div className="mx-auto lg:mx-0 max-w-md">
-            <div className="rounded-2xl overflow-hidden border-4 border-custom-teal shadow-xl transform hover:scale-105 transition-all duration-300">
+          <div className="mx-auto lg:mx-0 max-w-md relative">
+            <div className="absolute inset-0 bg-custom-teal/30 rounded-2xl transform rotate-3 scale-105 -z-10"></div>
+            <div className="rounded-2xl overflow-hidden border-4 border-custom-teal shadow-2xl transform hover:scale-105 transition-all duration-300 relative">
               <AspectRatio ratio={3/4}>
                 <img 
                   src="/kishor-portrait.jpg" 
@@ -58,6 +63,10 @@ const Hero: React.FC = () => {
                   className="w-full h-full object-cover" 
                 />
               </AspectRatio>
+              <div className="absolute bottom-0 left-0 right-0 bg-custom-teal/70 text-white p-4 backdrop-blur-sm">
+                <h3 className="text-xl font-bold">Kishor Upadhyaya</h3>
+                <p className="text-sm">IT Professional & Account Recovery Expert</p>
+              </div>
             </div>
           </div>
         </div>
