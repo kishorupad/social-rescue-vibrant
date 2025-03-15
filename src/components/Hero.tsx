@@ -1,5 +1,5 @@
 
-import React from 'react';
+import React, { useState } from 'react';
 import { Button } from "@/components/ui/button";
 import { ArrowRight, ShieldCheck } from 'lucide-react';
 import AnimatedText from './AnimatedText';
@@ -7,6 +7,13 @@ import { AspectRatio } from "@/components/ui/aspect-ratio";
 import { Link } from 'react-router-dom';
 
 const Hero: React.FC = () => {
+  const [imageError, setImageError] = useState(false);
+
+  const handleImageError = () => {
+    console.error("Image failed to load");
+    setImageError(true);
+  };
+
   return (
     <section 
       id="home"
@@ -64,11 +71,18 @@ const Hero: React.FC = () => {
             {/* Featured photo with styled container */}
             <div className="rounded-2xl overflow-hidden border-4 border-[#4DB6AC] shadow-2xl transform hover:scale-105 transition-all duration-300 relative">
               <AspectRatio ratio={3/4}>
-                <img 
-                  src="/kkk.PNG" 
-                  alt="Kishor Upadhyaya - Account Recovery Specialist" 
-                  className="w-full h-full object-cover" 
-                />
+                {imageError ? (
+                  <div className="w-full h-full flex items-center justify-center bg-gray-100 text-gray-500">
+                    Image not found
+                  </div>
+                ) : (
+                  <img 
+                    src="/kkk.PNG" 
+                    alt="Kishor Upadhyaya - Account Recovery Specialist" 
+                    className="w-full h-full object-cover"
+                    onError={handleImageError}
+                  />
+                )}
               </AspectRatio>
               
               {/* Caption overlay */}
