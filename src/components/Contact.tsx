@@ -22,10 +22,10 @@ const Contact: React.FC = () => {
       value: 'kishorupadhyaya222@gmail.com',
     },
     {
-      icon: <MessageSquare className="h-10 w-10 text-blue-600" />,
+      icon: <MessageSquare className="h-10 w-10 text-custom-teal" />,
       title: 'Live Chat',
       description: 'Chat with me directly',
-      value: 'Available 9am-6pm EST',
+      value: 'Available 7am-10pm NPT',
     },
   ];
 
@@ -53,7 +53,7 @@ const Contact: React.FC = () => {
                       </label>
                       <Input 
                         id="name" 
-                        placeholder="John Doe" 
+                        placeholder="" 
                         className="border-gray-200 focus:border-blue-500"
                       />
                     </div>
@@ -64,7 +64,7 @@ const Contact: React.FC = () => {
                       <Input 
                         id="email" 
                         type="email" 
-                        placeholder="john@example.com" 
+                        placeholder="" 
                         className="border-gray-200 focus:border-blue-500"
                       />
                     </div>
