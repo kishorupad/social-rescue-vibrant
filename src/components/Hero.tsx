@@ -9,34 +9,35 @@ const Hero: React.FC = () => {
   return (
     <section 
       id="home"
-      className="relative pt-32 pb-20 md:pt-40 md:pb-32 overflow-hidden border-custom-teal border-t-8"
+      className="relative pt-32 pb-20 md:pt-40 md:pb-32 overflow-hidden border-t-8 border-[#4DB6AC]"
+      style={{ backgroundColor: '#FFFFFF' }}
     >
       <div className="container mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div className="max-w-2xl mx-auto lg:mx-0 text-center lg:text-left">
-            <div className="inline-flex items-center justify-center px-4 py-2 mb-6 rounded-full bg-custom-lightblue/30 border border-custom-teal">
-              <ShieldCheck className="h-4 w-4 text-custom-teal mr-2" />
-              <span className="text-sm font-medium text-custom-teal">Professional Account Recovery</span>
+            <div className="inline-flex items-center justify-center px-4 py-2 mb-6 rounded-full bg-[#F5F5F5] border border-[#4DB6AC]">
+              <ShieldCheck className="h-4 w-4 text-[#4DB6AC] mr-2" />
+              <span className="text-sm font-medium text-[#4DB6AC]">Professional Account Recovery</span>
             </div>
             
-            <h1 className="text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight mb-3 font-montserrat text-custom-teal animate-fade-in">
+            <h1 className="text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight mb-3 font-montserrat text-[#4DB6AC] animate-fade-in">
               Kishor Upadhyaya
             </h1>
             
             <AnimatedText 
               text="Social Media Account Recovery Expert" 
-              className="text-2xl md:text-3xl font-bold mb-6 text-custom-green"
+              className="text-2xl md:text-3xl font-bold mb-6 text-[#6C9BCF]"
             />
             
             <AnimatedText 
               text="IT professional with over 7 years of experience helping clients recover hacked Facebook, Instagram, YouTube accounts and other social media platforms with a proven track record of success."
-              className="text-xl text-gray-600 max-w-2xl mx-auto lg:mx-0 mb-8 font-roboto"
+              className="text-xl text-[#333333] max-w-2xl mx-auto lg:mx-0 mb-8 font-roboto"
               delay={200}
             />
             
             <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mt-8">
               <Button 
-                className="bg-custom-teal hover:bg-custom-teal/90 hover:scale-105 transition-all px-6 py-6 text-lg w-full sm:w-auto"
+                className="bg-[#4DB6AC] hover:bg-[#4DB6AC]/90 hover:scale-105 transition-all px-6 py-6 text-lg w-full sm:w-auto text-white"
                 size="lg"
               >
                 Get Help Now
@@ -45,7 +46,7 @@ const Hero: React.FC = () => {
               
               <Button 
                 variant="outline" 
-                className="border-custom-teal hover:bg-custom-teal/20 text-custom-teal hover:text-custom-teal/90 hover:scale-105 transition-all px-6 py-6 text-lg w-full sm:w-auto"
+                className="border-[#4DB6AC] hover:bg-[#4DB6AC]/20 text-[#4DB6AC] hover:text-[#4DB6AC]/90 hover:scale-105 transition-all px-6 py-6 text-lg w-full sm:w-auto"
                 size="lg"
               >
                 View Success Stories
@@ -55,10 +56,10 @@ const Hero: React.FC = () => {
 
           <div className="mx-auto lg:mx-0 max-w-md relative">
             {/* Background decorative element for the image */}
-            <div className="absolute inset-0 bg-custom-teal/30 rounded-2xl transform rotate-3 scale-105 -z-10"></div>
+            <div className="absolute inset-0 bg-[#6C9BCF]/30 rounded-2xl transform rotate-3 scale-105 -z-10"></div>
             
             {/* Featured photo with styled container */}
-            <div className="rounded-2xl overflow-hidden border-4 border-custom-teal shadow-2xl transform hover:scale-105 transition-all duration-300 relative">
+            <div className="rounded-2xl overflow-hidden border-4 border-[#4DB6AC] shadow-2xl transform hover:scale-105 transition-all duration-300 relative">
               <AspectRatio ratio={3/4}>
                 <img 
                   src="/kishor-portrait.jpg" 
@@ -68,22 +69,22 @@ const Hero: React.FC = () => {
               </AspectRatio>
               
               {/* Caption overlay */}
-              <div className="absolute bottom-0 left-0 right-0 bg-custom-teal/70 text-white p-4 backdrop-blur-sm">
+              <div className="absolute bottom-0 left-0 right-0 bg-[#4DB6AC]/70 text-white p-4 backdrop-blur-sm">
                 <h3 className="text-xl font-bold">Kishor Upadhyaya</h3>
                 <p className="text-sm">IT Professional & Account Recovery Expert</p>
               </div>
             </div>
             
             {/* Decorative elements */}
-            <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-custom-green/20 rounded-full -z-10"></div>
-            <div className="absolute -top-4 -left-4 w-16 h-16 bg-custom-teal/20 rounded-full -z-10"></div>
+            <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-[#6C9BCF]/20 rounded-full -z-10"></div>
+            <div className="absolute -top-4 -left-4 w-16 h-16 bg-[#4DB6AC]/20 rounded-full -z-10"></div>
           </div>
         </div>
       </div>
       
       {/* Background decoration */}
-      <div className="absolute -top-10 right-0 w-72 h-72 bg-custom-lightblue/30 rounded-full blur-3xl opacity-60 -z-10"></div>
-      <div className="absolute bottom-0 left-0 w-96 h-96 bg-custom-lightblue/30 rounded-full blur-3xl opacity-60 -z-10"></div>
+      <div className="absolute -top-10 right-0 w-72 h-72 bg-[#F5F5F5] rounded-full blur-3xl opacity-60 -z-10"></div>
+      <div className="absolute bottom-0 left-0 w-96 h-96 bg-[#F5F5F5] rounded-full blur-3xl opacity-60 -z-10"></div>
     </section>
   );
 };
