@@ -1,4 +1,3 @@
-
 import type { Config } from "tailwindcss";
 
 export default {
@@ -67,29 +66,12 @@ export default {
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
 				},
-				blue: {
-					50: '#f0f9ff',
-					100: '#e0f2fe',
-					200: '#bae6fd',
-					300: '#7dd3fc',
-					400: '#38bdf8',
-					500: '#0ea5e9',
-					600: '#0284c7',
-					700: '#0369a1',
-					800: '#075985',
-					900: '#0c4a6e',
-				},
-				navy: {
-					50: '#f5f7fa',
-					100: '#e4e9f2',
-					200: '#cbd4e6',
-					300: '#a6b6d3',
-					400: '#7a91bc',
-					500: '#5d73a6',
-					600: '#485c8a',
-					700: '#3b4a71',
-					800: '#34405f',
-					900: '#2f3851',
+				custom: {
+					teal: "#2b6777",
+					lightblue: "#c8d8e4",
+					white: "#ffffff",
+					lightgray: "#f2f2f2",
+					green: "#52ab98"
 				},
 			},
 			borderRadius: {

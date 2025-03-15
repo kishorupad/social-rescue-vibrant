@@ -82,7 +82,6 @@ const Testimonials: React.FC = () => {
         <AnimatedText 
           text="Real feedback from clients who recovered their accounts" 
           className="section-subheading"
-          delay={100}
         />
         
         <div className="flex justify-center gap-8 mb-8">
@@ -95,7 +94,7 @@ const Testimonials: React.FC = () => {
           </div>
           
           <div className="flex items-center bg-white px-4 py-3 rounded-lg shadow-sm">
-            <MessageCircle className="text-blue-500 w-5 h-5 mr-2" />
+            <MessageCircle className="text-custom-teal w-5 h-5 mr-2" />
             <div>
               <div className="font-bold text-lg">{totalReviews}+ Reviews</div>
               <div className="text-xs text-gray-500">From verified clients</div>
@@ -103,7 +102,7 @@ const Testimonials: React.FC = () => {
           </div>
           
           <div className="flex items-center bg-white px-4 py-3 rounded-lg shadow-sm">
-            <ThumbsUp className="text-green-500 w-5 h-5 mr-2" />
+            <ThumbsUp className="text-custom-green w-5 h-5 mr-2" />
             <div>
               <div className="font-bold text-lg">98% Success</div>
               <div className="text-xs text-gray-500">Account recovery rate</div>

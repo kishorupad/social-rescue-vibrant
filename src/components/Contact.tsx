@@ -10,23 +10,23 @@ import AnimatedText from './AnimatedText';
 const Contact: React.FC = () => {
   const contactMethods = [
     {
-      icon: <Phone className="h-10 w-10 text-blue-600" />,
+      icon: <Phone className="h-10 w-10 text-custom-teal" />,
       title: 'Call Me',
       description: 'Speak directly about your issue',
       value: '+977 9843818304',
     },
     {
-      icon: <Mail className="h-10 w-10 text-blue-600" />,
+      icon: <Mail className="h-10 w-10 text-custom-teal" />,
       title: 'Email Me',
       description: 'Send details about your problem',
       value: 'kishorupadhyaya222@gmail.com',
     },
-    // {
-    //   icon: <MessageSquare className="h-10 w-10 text-blue-600" />,
-    //   title: 'Live Chat',
-    //   description: 'Chat with me directly',
-    //   value: 'Available 9am-6pm EST',
-    // },
+    {
+      icon: <MessageSquare className="h-10 w-10 text-blue-600" />,
+      title: 'Live Chat',
+      description: 'Chat with me directly',
+      value: 'Available 9am-6pm EST',
+    },
   ];
 
   return (
@@ -39,7 +39,6 @@ const Contact: React.FC = () => {
         <AnimatedText 
           text="Let me help you recover your account" 
           className="section-subheading"
-          delay={100}
         />
         
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
@@ -54,7 +53,7 @@ const Contact: React.FC = () => {
                       </label>
                       <Input 
                         id="name" 
-                        placeholder="your name" 
+                        placeholder="John Doe" 
                         className="border-gray-200 focus:border-blue-500"
                       />
                     </div>
@@ -65,7 +64,7 @@ const Contact: React.FC = () => {
                       <Input 
                         id="email" 
                         type="email" 
-                        placeholder="your emmail" 
+                        placeholder="john@example.com" 
                         className="border-gray-200 focus:border-blue-500"
                       />
                     </div>
@@ -77,7 +76,7 @@ const Contact: React.FC = () => {
                     </label>
                     <select 
                       id="platform" 
-                      className="w-full rounded-md border border-gray-200 py-2 px-3 text-gray-700 focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+                      className="w-full rounded-md border border-custom-lightblue py-2 px-3 text-gray-700 focus:border-custom-teal focus:outline-none focus:ring-1 focus:ring-custom-teal"
                     >
                       <option value="">Select a platform</option>
                       <option value="facebook">Facebook</option>
@@ -94,13 +93,13 @@ const Contact: React.FC = () => {
                     <Textarea 
                       id="message" 
                       placeholder="Please provide details about your account issue..." 
-                      className="min-h-[120px] border-gray-200 focus:border-blue-500"
+                      className="min-h-[120px] border-custom-lightblue focus:border-custom-teal"
                     />
                   </div>
                   
                   <Button 
                     type="submit" 
-                    className="w-full bg-blue-600 hover:bg-blue-700"
+                    className="w-full bg-custom-teal hover:bg-custom-green"
                   >
                     Submit Request
                   </Button>
@@ -122,7 +121,7 @@ const Contact: React.FC = () => {
                   <div>
                     <h3 className="font-bold text-lg mb-1">{method.title}</h3>
                     <p className="text-sm text-gray-600 mb-2">{method.description}</p>
-                    <p className="font-medium text-blue-700">{method.value}</p>
+                    <p className="font-medium text-custom-teal">{method.value}</p>
                   </div>
                 </CardContent>
               </Card>

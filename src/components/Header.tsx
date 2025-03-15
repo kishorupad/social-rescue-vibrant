@@ -44,8 +44,8 @@ const Header: React.FC = () => {
     >
       <div className="container mx-auto flex items-center justify-between">
         <a href="#home" className="flex items-center space-x-2">
-          <LockKeyholeOpen className="h-7 w-7 text-blue-600" />
-          <span className="text-xl font-bold">Kishor Upadhyaya</span>
+          <LockKeyholeOpen className="h-7 w-7 text-custom-teal" />
+          <span className="text-xl font-bold text-custom-teal">Kishor Upadhyaya</span>
         </a>
 
         {/* Desktop Navigation */}
@@ -54,12 +54,12 @@ const Header: React.FC = () => {
             <a
               key={item.label}
               href={item.href}
-              className="text-sm font-medium text-gray-700 hover:text-blue-600 transition-colors"
+              className="text-sm font-medium text-gray-700 hover:text-custom-teal transition-colors"
             >
               {item.label}
             </a>
           ))}
-          <Button className="bg-blue-600 hover:bg-blue-700 transition-colors">
+          <Button className="bg-custom-teal hover:bg-custom-teal/90 transition-colors">
             Get Help Now
           </Button>
         </nav>
@@ -94,14 +94,14 @@ const Header: React.FC = () => {
               <a
                 key={item.label}
                 href={item.href}
-                className="text-xl font-medium text-gray-800 hover:text-blue-600 transition-colors"
+                className="text-xl font-medium text-gray-800 hover:text-custom-teal transition-colors"
                 onClick={closeMobileMenu}
               >
                 {item.label}
               </a>
             ))}
             <Button 
-              className="bg-blue-600 hover:bg-blue-700 transition-colors w-full mt-4"
+              className="bg-custom-teal hover:bg-custom-teal/90 transition-colors w-full mt-4"
               onClick={closeMobileMenu}
             >
               Get Help Now
