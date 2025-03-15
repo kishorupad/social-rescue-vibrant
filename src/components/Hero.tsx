@@ -64,8 +64,8 @@ const Hero: React.FC = () => {
             {/* Featured photo with styled container */}
             <div className="rounded-2xl overflow-hidden border-4 border-[#4DB6AC] shadow-2xl transform hover:scale-105 transition-all duration-300 relative">
               <AspectRatio ratio={3/4}>
-                <img 
-                  src="/kkk.png" 
+              <img 
+                  src="/kkk.PNG" 
                   alt="Kishor Upadhyaya - Account Recovery Specialist" 
                   className="w-full h-full object-cover" 
                 />

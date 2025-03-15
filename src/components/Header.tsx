@@ -44,7 +44,7 @@ const Header: React.FC = () => {
     >
       <div className="container mx-auto flex items-center justify-between">
         <a href="#home" className="flex items-center space-x-2">
-          <LockKeyholeOpen className="h-7 w-7 text-custom-teal" />
+          {/* <LockKeyholeOpen className="h-7 w-7 text-custom-teal" /> */}
           <span className="text-xl font-bold text-custom-teal">Kishor Upadhyaya</span>
         </a>
 
