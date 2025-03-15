@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowRight, ShieldCheck } from 'lucide-react';
 import AnimatedText from './AnimatedText';
 import { AspectRatio } from "@/components/ui/aspect-ratio";
+import { Link } from 'react-router-dom';
 
 const Hero: React.FC = () => {
   return (
@@ -39,6 +40,7 @@ const Hero: React.FC = () => {
               <Button 
                 className="bg-[#4DB6AC] hover:bg-[#4DB6AC]/90 hover:scale-105 transition-all px-6 py-6 text-lg w-full sm:w-auto text-white"
                 size="lg"
+                onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
               >
                 Get Help Now
                 <ArrowRight className="ml-2 h-5 w-5" />
@@ -48,6 +50,7 @@ const Hero: React.FC = () => {
                 variant="outline" 
                 className="border-[#4DB6AC] hover:bg-[#4DB6AC]/20 text-[#4DB6AC] hover:text-[#4DB6AC]/90 hover:scale-105 transition-all px-6 py-6 text-lg w-full sm:w-auto"
                 size="lg"
+                onClick={() => document.getElementById('testimonials')?.scrollIntoView({ behavior: 'smooth' })}
               >
                 View Success Stories
               </Button>
