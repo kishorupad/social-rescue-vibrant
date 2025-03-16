@@ -1,12 +1,45 @@
 
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { Button } from "@/components/ui/button";
 import { ArrowRight, ShieldCheck } from 'lucide-react';
 import AnimatedText from './AnimatedText';
 import { AspectRatio } from "@/components/ui/aspect-ratio";
 import { Link } from 'react-router-dom';
 
+// Try multiple image sources to ensure one works
 const Hero: React.FC = () => {
+  const [imageError, setImageError] = useState(false);
+  const [imageSrc, setImageSrc] = useState('/kkk.PNG');  // Start with the PNG version from public folder
+
+  // Try different image formats if the first one fails
+  const handleImageError = () => {
+    console.error("Image failed to load:", imageSrc);
+    
+    if (imageSrc === '/kkk.PNG') {
+      console.log("Trying lowercase extension...");
+      setImageSrc('/kkk.png');
+    } else if (imageSrc === '/kkk.png') {
+      console.log("Trying jpg extension...");
+      setImageSrc('/kkk.jpg');
+    } else if (imageSrc === '/kkk.jpg') {
+      // Try direct import as last resort
+      import('../kkk.jpg').then(img => {
+        setImageSrc(img.default);
+      }).catch(() => {
+        console.log("All image formats failed to load");
+        setImageError(true);
+      });
+    } else {
+      console.log("All image formats failed to load");
+      setImageError(true);
+    }
+  };
+
+  // Reset error state when imageSrc changes
+  useEffect(() => {
+    setImageError(false);
+  }, [imageSrc]);
+
   return (
     <section 
       id="home"
@@ -64,8 +97,8 @@ const Hero: React.FC = () => {
             {/* Featured photo with styled container */}
             <div className="rounded-2xl overflow-hidden border-4 border-[#4DB6AC] shadow-2xl transform hover:scale-105 transition-all duration-300 relative">
               <AspectRatio ratio={3/4}>
-              <img 
-                  src="/kkk.PNG" 
+                <img 
+                  src="/kishor-portrait.jpg" 
                   alt="Kishor Upadhyaya - Account Recovery Specialist" 
                   className="w-full h-full object-cover" 
                 />
