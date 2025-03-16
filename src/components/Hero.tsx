@@ -6,17 +6,39 @@ import AnimatedText from './AnimatedText';
 import { AspectRatio } from "@/components/ui/aspect-ratio";
 import { Link } from 'react-router-dom';
 
-// Import the image directly to ensure it's properly bundled
-import profileImage from '../kkk.jpg';
-
+// Try multiple image sources to ensure one works
 const Hero: React.FC = () => {
   const [imageError, setImageError] = useState(false);
+  const [imageSrc, setImageSrc] = useState('/kkk.PNG');  // Start with the PNG version from public folder
 
-  // We'll try the direct import first, then fallback to public paths if needed
+  // Try different image formats if the first one fails
   const handleImageError = () => {
-    console.error("Image failed to load");
-    setImageError(true);
+    console.error("Image failed to load:", imageSrc);
+    
+    if (imageSrc === '/kkk.PNG') {
+      console.log("Trying lowercase extension...");
+      setImageSrc('/kkk.png');
+    } else if (imageSrc === '/kkk.png') {
+      console.log("Trying jpg extension...");
+      setImageSrc('/kkk.jpg');
+    } else if (imageSrc === '/kkk.jpg') {
+      // Try direct import as last resort
+      import('../kkk.jpg').then(img => {
+        setImageSrc(img.default);
+      }).catch(() => {
+        console.log("All image formats failed to load");
+        setImageError(true);
+      });
+    } else {
+      console.log("All image formats failed to load");
+      setImageError(true);
+    }
   };
+
+  // Reset error state when imageSrc changes
+  useEffect(() => {
+    setImageError(false);
+  }, [imageSrc]);
 
   return (
     <section 
@@ -79,12 +101,12 @@ const Hero: React.FC = () => {
                   <div className="w-full h-full flex items-center justify-center bg-gray-100 text-gray-500">
                     <div className="text-center p-4">
                       <p>Image could not be loaded</p>
-                      <p className="text-xs mt-2">Please check the file exists in the public folder</p>
+                      <p className="text-xs mt-2">Image path tried: {imageSrc}</p>
                     </div>
                   </div>
                 ) : (
                   <img 
-                    src={profileImage} 
+                    src={imageSrc} 
                     alt="Kishor Upadhyaya - Account Recovery Specialist" 
                     className="w-full h-full object-cover"
                     onError={handleImageError}
