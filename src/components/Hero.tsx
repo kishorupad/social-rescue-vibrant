@@ -1,5 +1,5 @@
 
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Button } from "@/components/ui/button";
 import { ArrowRight, ShieldCheck } from 'lucide-react';
 import AnimatedText from './AnimatedText';
@@ -8,11 +8,28 @@ import { Link } from 'react-router-dom';
 
 const Hero: React.FC = () => {
   const [imageError, setImageError] = useState(false);
+  const [imageSrc, setImageSrc] = useState('/kkk.PNG');
 
+  // Try different image formats if the first one fails
   const handleImageError = () => {
-    console.error("Image failed to load");
-    setImageError(true);
+    console.error("Image failed to load:", imageSrc);
+    
+    if (imageSrc === '/kkk.PNG') {
+      console.log("Trying lowercase extension...");
+      setImageSrc('/kkk.png');
+    } else if (imageSrc === '/kkk.png') {
+      console.log("Trying jpg extension...");
+      setImageSrc('/kkk.jpg');
+    } else {
+      console.log("All image formats failed to load");
+      setImageError(true);
+    }
   };
+
+  // Reset error state when imageSrc changes
+  useEffect(() => {
+    setImageError(false);
+  }, [imageSrc]);
 
   return (
     <section 
@@ -73,11 +90,14 @@ const Hero: React.FC = () => {
               <AspectRatio ratio={3/4}>
                 {imageError ? (
                   <div className="w-full h-full flex items-center justify-center bg-gray-100 text-gray-500">
-                    Image not found
+                    <div className="text-center p-4">
+                      <p>Image could not be loaded</p>
+                      <p className="text-xs mt-2">Please check the file exists in the public folder</p>
+                    </div>
                   </div>
                 ) : (
                   <img 
-                    src="/kkk.PNG" 
+                    src={imageSrc} 
                     alt="Kishor Upadhyaya - Account Recovery Specialist" 
                     className="w-full h-full object-cover"
                     onError={handleImageError}
