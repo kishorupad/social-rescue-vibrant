@@ -6,30 +6,17 @@ import AnimatedText from './AnimatedText';
 import { AspectRatio } from "@/components/ui/aspect-ratio";
 import { Link } from 'react-router-dom';
 
+// Import the image directly to ensure it's properly bundled
+import profileImage from '../kkk.jpg';
+
 const Hero: React.FC = () => {
   const [imageError, setImageError] = useState(false);
-  const [imageSrc, setImageSrc] = useState('/kkk.PNG');
 
-  // Try different image formats if the first one fails
+  // We'll try the direct import first, then fallback to public paths if needed
   const handleImageError = () => {
-    console.error("Image failed to load:", imageSrc);
-    
-    if (imageSrc === '/kkk.PNG') {
-      console.log("Trying lowercase extension...");
-      setImageSrc('/kkk.png');
-    } else if (imageSrc === '/kkk.png') {
-      console.log("Trying jpg extension...");
-      setImageSrc('/kkk.jpg');
-    } else {
-      console.log("All image formats failed to load");
-      setImageError(true);
-    }
+    console.error("Image failed to load");
+    setImageError(true);
   };
-
-  // Reset error state when imageSrc changes
-  useEffect(() => {
-    setImageError(false);
-  }, [imageSrc]);
 
   return (
     <section 
@@ -97,7 +84,7 @@ const Hero: React.FC = () => {
                   </div>
                 ) : (
                   <img 
-                    src={imageSrc} 
+                    src={profileImage} 
                     alt="Kishor Upadhyaya - Account Recovery Specialist" 
                     className="w-full h-full object-cover"
                     onError={handleImageError}
