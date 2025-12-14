@@ -67,11 +67,18 @@ export default {
 					ring: 'hsl(var(--sidebar-ring))'
 				},
 				custom: {
-					teal: "#2b6777",
-					lightblue: "#c8d8e4",
+					teal: "#00d4ff",
+					lightblue: "#1a1035",
 					white: "#ffffff",
-					lightgray: "#f2f2f2",
-					green: "#52ab98"
+					lightgray: "#0d0a1a",
+					green: "#00ff88",
+					dark: "#0a0614",
+					purple: "#bf5af2",
+					violet: "#8b5cf6",
+					pink: "#ff6b9d",
+					orange: "#ff9f43",
+					cyan: "#00d4ff",
+					yellow: "#ffd93d"
 				},
 			},
 			borderRadius: {
