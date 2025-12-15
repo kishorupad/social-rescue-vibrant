@@ -1,12 +1,15 @@
 
 import React, { useState, useEffect } from 'react';
 import { Button } from "@/components/ui/button";
-import { LockKeyholeOpen, Menu, X } from 'lucide-react';
+import { LockKeyholeOpen, Menu, X, Facebook, Youtube } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useLanguage } from '@/contexts/LanguageContext';
+import { Link, useLocation } from 'react-router-dom';
 
 const Header: React.FC = () => {
   const { t } = useLanguage();
+  const location = useLocation();
+  const isHomePage = location.pathname === '/';
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
@@ -17,6 +20,11 @@ const Header: React.FC = () => {
     { label: t('nav.about'), href: '#about' },
     { label: t('nav.faq'), href: '#faq' },
     { label: t('nav.contact'), href: '#contact' },
+  ];
+
+  const servicePages = [
+    { label: 'Facebook Recovery', href: '/facebook-recovery-nepal', icon: <Facebook className="h-4 w-4" /> },
+    { label: 'YouTube Recovery', href: '/youtube-recovery-nepal', icon: <Youtube className="h-4 w-4" /> },
   ];
 
   useEffect(() => {
@@ -46,25 +54,52 @@ const Header: React.FC = () => {
       )}
     >
       <div className="container mx-auto flex items-center justify-between">
-        <a href="#home" className="flex items-center space-x-2">
+        <Link to="/" className="flex items-center space-x-2">
           {/* <LockKeyholeOpen className="h-7 w-7 text-custom-teal" /> */}
           <span className="text-xl font-bold bg-gradient-to-r from-cyan-400 via-purple-500 to-pink-500 bg-clip-text text-transparent">Kishor Upadhyaya</span>
-        </a>
+        </Link>
 
         {/* Desktop Navigation */}
         <nav className="hidden md:flex items-center space-x-8">
-          {navItems.map((item) => (
-            <a
-              key={item.label}
-              href={item.href}
-              className="text-sm font-medium text-gray-300 hover:text-cyan-400 transition-colors"
-            >
-              {item.label}
-            </a>
-          ))}
+          {isHomePage ? (
+            navItems.map((item) => (
+              <a
+                key={item.label}
+                href={item.href}
+                className="text-sm font-medium text-gray-300 hover:text-cyan-400 transition-colors"
+              >
+                {item.label}
+              </a>
+            ))
+          ) : (
+            <Link to="/" className="text-sm font-medium text-gray-300 hover:text-cyan-400 transition-colors">
+              Home
+            </Link>
+          )}
+          
+          {/* Service Pages Links */}
+          <div className="flex items-center space-x-4">
+            {servicePages.map((page) => (
+              <Link
+                key={page.href}
+                to={page.href}
+                className="flex items-center text-sm font-medium text-gray-300 hover:text-cyan-400 transition-colors"
+              >
+                {page.icon}
+                <span className="ml-1">{page.label}</span>
+              </Link>
+            ))}
+          </div>
+          
           <Button 
             className="bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-500 hover:to-pink-500 transition-all shadow-lg shadow-purple-500/25"
-            onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+            onClick={() => {
+              if (isHomePage) {
+                document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
+              } else {
+                window.location.href = '/#contact';
+              }
+            }}
           >
             {t('hero.cta')}
           </Button>
@@ -96,21 +131,52 @@ const Header: React.FC = () => {
       >
         <div className="container mx-auto pt-20 px-4">
           <nav className="flex flex-col space-y-6">
-            {navItems.map((item) => (
-              <a
-                key={item.label}
-                href={item.href}
+            {isHomePage ? (
+              navItems.map((item) => (
+                <a
+                  key={item.label}
+                  href={item.href}
+                  className="text-xl font-medium text-gray-200 hover:text-cyan-400 transition-colors"
+                  onClick={closeMobileMenu}
+                >
+                  {item.label}
+                </a>
+              ))
+            ) : (
+              <Link
+                to="/"
                 className="text-xl font-medium text-gray-200 hover:text-cyan-400 transition-colors"
                 onClick={closeMobileMenu}
               >
-                {item.label}
-              </a>
-            ))}
+                Home
+              </Link>
+            )}
+            
+            {/* Service Pages in Mobile */}
+            <div className="border-t border-purple-500/30 pt-4">
+              <p className="text-sm text-gray-500 mb-3">Recovery Services</p>
+              {servicePages.map((page) => (
+                <Link
+                  key={page.href}
+                  to={page.href}
+                  className="flex items-center text-lg font-medium text-gray-200 hover:text-cyan-400 transition-colors py-2"
+                  onClick={closeMobileMenu}
+                >
+                  {page.icon}
+                  <span className="ml-2">{page.label}</span>
+                </Link>
+              ))}
+            </div>
+            
             <Button 
               className="bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-500 hover:to-pink-500 transition-all w-full mt-4"
               onClick={() => {
                 closeMobileMenu();
-                document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
+                if (isHomePage) {
+                  document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
+                } else {
+                  window.location.href = '/#contact';
+                }
               }}
             >
               {t('hero.cta')}

@@ -1,0 +1,9 @@
+# Robots.txt for kishorupadhyaya.com.np
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://kishorupadhyaya.com.np/sitemap.xml
+
+# Crawl-delay (optional, for polite crawling)
+Crawl-delay: 1
